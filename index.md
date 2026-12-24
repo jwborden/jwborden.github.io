@@ -2,9 +2,9 @@
 layout: default
 ---
 
-# Supercalifragilistic
+# J. Wesley Borden
 
-A place for notes and projects.
+Wesley Borden's personal website, hosted on GitHub Pages.
 
 ## Posts
 
