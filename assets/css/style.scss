@@ -1,0 +1,12 @@
+---
+---
+:root { color-scheme: light dark; --bg:#f7f9fb; --ink:#17212b; --link:#1d5fa7; --line:#c9d4df; }
+@media (prefers-color-scheme: dark) { :root { --bg:#121a22; --ink:#e3eaf1; --link:#87bdf5; --line:#334252; } }
+body { max-width: 42rem; margin: 0 auto; padding: 1.5rem; background: var(--bg); color: var(--ink); font: 1.05rem/1.65 Charter, "Bitstream Charter", Georgia, serif; }
+a { color: var(--link); }
+nav { display: flex; gap: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.brand { margin-right: auto; font-weight: bold; }
+h1 { font-size: 2.2rem; line-height: 1.15; }
+footer { margin-top: 4rem; font-size: .85rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+img { max-width: 100%; }
+pre { overflow-x: auto; }
